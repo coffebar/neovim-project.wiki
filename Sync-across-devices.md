@@ -1,3 +1,5 @@
+## Sync projects history and sessions across devices
+
 Sessions and history can be synced across your devices with a help of such tools as rsync, [Syncthing](https://syncthing.net/), Nextcloud, Dropbox, etc.
 
 Set plugin's option `datapath` to a directory, that will be synced by external app:
