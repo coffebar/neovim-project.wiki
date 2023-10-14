@@ -28,4 +28,9 @@ If you want to have a project inside the other project, for example `~/work/my-w
     },
 ```
 
+## Ways to open a project
 
+1. By [commands](https://github.com/coffebar/neovim-project#commands) from the nvim.
+2. From the terminal after cd into project `cd ~/work/project && nvim`.
+3. From the terminal with project root path as argument `nvim ~/work/project`.
+4. `nvim` without arguments from the $HOME directory will open your last project.
